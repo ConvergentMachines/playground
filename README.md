@@ -1,5 +1,8 @@
 # WebQit Playground
 
+> [!IMPORTANT]
+> 🚀 **Playground is transitioning from "@webqit/playground" to "@convergentmachines/playground".**
+
 Welcome to the WebQit playground.
 
 This directory contains series of interactive examples that demonstrate the core capabilities of the WebQit stack, starting with **[LiveResponse](https://github.com/webqit/node-live-response)** and **[LinkedQL](https://github.com/linked-db/linked-ql)**—both demonstrated individually and together.
